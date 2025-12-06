@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="Styles/style.css"/>
+    <link rel="stylesheet" href="Styles/media.css"/>
+</head>
+<body>
+    <!-- Header -->
+
+    <header>
+      <div class="header">
+        <figure>
+          <img src="images/Logo.png" alt="Logo-image" title="Logo" width="150" height="70" />
+        </figure>
+        <div class="hamburger">
+           <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="searchBox">
+          <form action="">
+            <div>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text"/>
+            </div>
+          </form>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contactUs.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Destination Section -->
+
+    <section id="destinations" class="destinations">
+    <div class="container">
+        <h2>Featured Destinations</h2>
+        <div class="card-grid">
+            <article class="card slide-up">
+                <img src="images/parisImage.jpg" alt="Paris">
+                <h3>Paris, France</h3>
+                <p>Experience the city of lights with iconic monuments and world-class cuisine.</p>
+            </article>
+            <article class="card slide-up">
+                <img src="images/tokyoImage.jpg" alt="Tokyo">
+                <h3>Tokyo, Japan</h3>
+                <p>Immerse yourself in vibrant culture, technology, and traditional temples.</p>
+            </article>
+            <article class="card slide-up">
+                <img src="images/baliImage.jpg" alt="Bali">
+                <h3>Bali, Indonesia</h3>
+                <p>Relax on pristine beaches and explore ancient temples in paradise.</p>
+            </article>
+            <article class="card slide-up">
+                <img src="images/newYorkImage.jpg" alt="New York">
+                <h3>New York, USA</h3>
+                <p>The city that never sleeps offers endless entertainment and culture.</p>
+            </article>
+             <article class="card slide-up">
+                <img src="images/dubaiImage.jpg" alt="Dubai">
+                <h3>Dubai, UAE</h3>
+                <p>Relax on pristine beaches and explore ancient temples in paradise.</p>
+            </article>
+            <article class="card slide-up">
+                <img src="images/switzerlandImage.jpg" alt="Switzerland">
+                <h3>Switzerland</h3>
+                <p>The city that never sleeps offers endless entertainment and culture.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="itinerary" class="itinerary">
+    <div class="container">
+        <h2>Sample Itinerary</h2>
+        <div class="timeline slide-up">
+            <div class="timeline-item">
+                <h3>Day 1</h3>
+                <p>Arrival & Check-in</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Day 2-3</h3>
+                <p>City Tours & Sightseeing</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Day 4-5</h3>
+                <p>Adventure Activities</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Day 6</h3>
+                <p>Relaxation & Departure</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="pricing">
+    <div class="container">
+        <h2>Our Pricing</h2>
+        <div class="price-grid">
+            <article class="price-card slide-up">
+                <h3>Budget</h3>
+                <p class="price">$1,299</p>
+                <ul>
+                    <li>3-star hotel</li>
+                    <li>Flight included</li>
+                    <li>Basic tours</li>
+                </ul>
+                <button class="cta-btn">Select</button>
+            </article>
+            <article class="price-card slide-up highlighted">
+                <h3>Premium</h3>
+                <p class="price">$2,499</p>
+                <ul>
+                    <li>5-star hotel</li>
+                    <li>Flight included</li>
+                    <li>All tours included</li>
+                    <li>Meals included</li>
+                </ul>
+                <button class="cta-btn">Select</button>
+            </article>
+            <article class="price-card slide-up">
+                <h3>Luxury</h3>
+                <p class="price">$4,999</p>
+                <ul>
+                    <li>Luxury resort</li>
+                    <li>Private jet option</li>
+                    <li>Personal guide</li>
+                    <li>VIP treatment</li>
+                </ul>
+                <button class="cta-btn">Select</button>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="flights" class="flights">
+    <div class="container">
+        <h2>Flight Booking</h2>
+        <div class="booking-form slide-up">
+            <div class="form-group">
+                <label>From</label>
+                <input type="text" placeholder="Departure city">
+            </div>
+            <div class="form-group">
+                <label>To</label>
+                <input type="text" placeholder="Destination city">
+            </div>
+            <div class="form-group">
+                <label>Date</label>
+                <input type="date">
+            </div>
+            <button class="cta-btn">Search Flights</button>
+        </div>
+    </div>
+</section>
+
+<section id="hotels" class="hotels">
+    <div class="container">
+        <h2>Hotel Booking</h2>
+        <div class="booking-form slide-up">
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" placeholder="Hotel location">
+            </div>
+            <div class="form-group">
+                <label>Check-in</label>
+                <input type="date">
+            </div>
+            <div class="form-group">
+                <label>Check-out</label>
+                <input type="date">
+            </div>
+            <button class="cta-btn">Search Hotels</button>
+        </div>
+    </div>
+</section>
+
+<section id="corporate" class="corporate">
+    <div class="container">
+        <h2>Corporate Travel Solutions</h2>
+        <div class="corporate-grid">
+            <article class="corp-card slide-up">
+                <h3>🏢 Business Class</h3>
+                <p>Tailored packages for corporate events and team building.</p>
+            </article>
+            <article class="corp-card slide-up">
+                <h3>📊 Volume Discounts</h3>
+                <p>Special rates for large groups and recurring bookings.</p>
+            </article>
+            <article class="corp-card slide-up">
+                <h3>💼 24/7 Support</h3>
+                <p>Dedicated account manager for seamless travel management.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="visa" class="visa">
+    <div class="container">
+        <h2>Visa Assistance</h2>
+        <div class="visa-grid">
+            <article class="visa-card slide-up">
+                <h3>Visa Consultation</h3>
+                <p>Expert advice on visa requirements for your destination.</p>
+            </article>
+            <article class="visa-card slide-up">
+                <h3>Documentation</h3>
+                <p>Complete assistance with visa application documents.</p>
+            </article>
+            <article class="visa-card slide-up">
+                <h3>Fast Processing</h3>
+                <p>Expedited visa processing through our partner agencies.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="final-cta">
+    <div class="container">
+        <h2>Ready for Your Adventure?</h2>
+        <p>Start your journey today and create unforgettable memories</p>
+        <button class="cta-btn large">Plan Your Trip Now</button>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2024 TravelHub. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
